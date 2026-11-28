@@ -28,11 +28,11 @@
   <img src="./assets/icons/technologies.svg" width="20" height="20" valign="middle" /> <i>Technologies</i>
 </h2>
 
-<table width="100%">
+<table>
   <thead>
     <tr>
-      <th align="left">Category</th>
-      <th align="left" width="100%">Technologies</th>
+      <th align="left" width="160">Category</th>
+      <th align="left" width="740">Technologies</th>
     </tr>
   </thead>
   <tbody>
