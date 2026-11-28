@@ -25,36 +25,6 @@
 </p>
 
 <h2 align="center">
-  <img src="./assets/icons/experience.svg" width="20" height="20" valign="middle" /> <i>Experience</i>
-</h2>
-
-### Software Engineering Intern, [Gattai](https://gattai.ai) *(Private Codebase)*
-
-- Contribute to cross-module backend APIs, relational data models, OpenAPI schema updates, and typed React/TypeScript frontend integration.
-- Built cross-module employee master-record workflows with tenant-scoped relational integrity and replay-safe idempotent write operations.
-- Implemented guarded lifecycle state transitions and optimistic concurrency controls using version validation and transactional row locking.
-- Authored cross-module integration and acceptance tests covering transaction rollbacks and duplicate source-ID handling via Git pull requests and code reviews.
-
-<h2 align="center">
-  <img src="./assets/icons/projects.svg" width="20" height="20" valign="middle" /> <i>Selected Projects</i>
-</h2>
-
-#### [Alpha](https://github.com/AmaanRizwan01/Alpha) · `Public` · Quantitative Trading Research & Execution System
-Decoupled Python strategy research lab and pure-Rust execution daemon built for scale-invariant backtesting and deterministic order management.
-- **Engineering highlights:** Multi-crate Rust workspace enforcing `#![forbid(unsafe_code)]` across pure-Rust execution and math crates, exact decimal accounting (`rust_decimal`), isolated PyO3/Maturin bindings over Polars and DuckDB research pipelines, SQLite WAL crash recovery, exchange-hosted atomic stops, and cross-language verification suites covering execution invariants and state recovery.
-- **Stack:** `Rust` · `Python` · `PyO3` · `Polars` · `DuckDB` · `SQLite WAL` · `Tokio`
-
-#### [Pulsereach](https://github.com/AmaanRizwan01/pulsereach) · `Public` · [Live Cockpit](https://pulsereach.vercel.app) · AI-Assisted Outreach & Application System
-Human-in-the-loop job application pipeline that matches ingested vacancies against structured candidate profiles, compiles single-page A4 PDFs, and gates outreach on Telegram approval.
-- **Engineering highlights:** Schema-validated (`Zod`) Gemini matching and tailoring pipeline, Playwright headless Chromium PDF rendering, Gmail draft automation, Vercel serverless Telegram inline-approval webhooks, Supabase candidate profile loading paired with atomic local `state.json` deduplication, and automated integration suites covering schema validation, document rendering, and workflow state transitions.
-- **Stack:** `TypeScript` · `Node.js` · `Gemini` · `Playwright` · `Supabase` · `Vercel` · `Google APIs` · `Telegram Bot API`
-
-#### Intralead · `Private SaaS` · B2B Lead Intelligence Platform
-Multi-tenant B2B lead intelligence SaaS covering streaming lead discovery, domain enrichment, credit-based billing, and CSV export workflows.
-- **Engineering highlights:** Server-Sent Events (`SSE`) lead streaming, PostgreSQL Row-Level Security (`RLS`) with atomic credit-ledger transactions, query caching, multi-layer rate limiting, and idempotent billing webhook handling.
-- **Stack:** `Next.js` · `TypeScript` · `Supabase` · `PostgreSQL` · `Server-Sent Events` · `Tailwind CSS`
-
-<h2 align="center">
   <img src="./assets/icons/technologies.svg" width="20" height="20" valign="middle" /> <i>Technologies</i>
 </h2>
 
