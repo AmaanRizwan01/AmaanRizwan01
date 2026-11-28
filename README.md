@@ -21,7 +21,7 @@
 </h2>
 
 <p align="center">
-  I'm <b>Amaan Rizwan</b>, a Software Engineering graduate based in the UAE, currently working as a Software Engineering Intern at <a href="https://gattai.ai">Gattai</a>. I focus on dependable backend architecture, typed full-stack products, and systems engineering across financial, automation, and SaaS workflows.
+  I'm <b>Amaan Rizwan</b>, a Software Engineering graduate based in the UAE, currently working as a Software Engineering Intern at Gattai. I focus on dependable backend architecture, typed full-stack products, and systems engineering across financial, automation, and SaaS workflows.
 </p>
 
 <h2 align="center">
